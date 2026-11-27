@@ -46,6 +46,7 @@ db= 10log(p/pref)
 
 ### Tutorials
 - [32-Bit Float Files Explained - Sound Devices](https://www.sounddevices.com/32-bit-float-files-explained/)
+- https://crazyamp.com/post/opamp/opamp-spec-aol-cmrr-psrr/
 - [Line level - Wikipedia](https://en.wikipedia.org/wiki/Line_level)
 - [Audio normalization explained: a complete guide to balanced sound](https://waves-system.com/en/actualites/audio-normalization/)
 - [WAV Files: File Structure, Case Analysis and PCM Explained](https://www.videoproc.com/resource/wav-file.htm)
